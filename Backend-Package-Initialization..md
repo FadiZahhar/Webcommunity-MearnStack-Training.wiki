@@ -5,7 +5,7 @@ then .
 1. npm init (initialize a package json file)
 2. fill the information needed for your project.
 
-then you may install the dependencies shared here.
+then you may install the dependencies shared [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Backend-Dependencies).
 
 1st:
 install all required dependencies
