@@ -6,7 +6,7 @@ npm install
 
 ## [express](https://www.npmjs.com/package/express)
 
-## [jsonwebtoken] (https://www.npmjs.com/package/jsonwebtoken)
+## [jsonwebtoken](https://www.npmjs.com/package/jsonwebtoken)
 
 ## [config](https://www.npmjs.com/package/config)
 
