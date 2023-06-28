@@ -75,6 +75,13 @@ Please note that in a real-world application, you'd typically see this route per
 such as validating input data, hashing passwords for security, and storing user information in a database. 
 This code is a simplified representation and only sends a static text response.
 
+### postman output of the users
+
+#### api/users
+
+<img width="988" alt="Screenshot 2023-06-29 at 1 53 18 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/382f69c1-f176-4bcd-bd5e-044ff22ae7cd">
+
+
 ## explaining the auth.js
 This code defines two API endpoints for an Express.js application using the Express Router. Here's what each part of the code does:
 
