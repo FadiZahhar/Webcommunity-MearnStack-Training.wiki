@@ -33,8 +33,8 @@ app.use('/api/users', require('./routes/users'));
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/contacts', require('./routes/contacts'));
 `
-you may find the final code of the server.js [here]
-
+you may find the final code of the server.js [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/backend-routes/backend/server.js)
+you may find the branch of the routes best practices [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/tree/backend-routes/backend/routes)
 ## explaining the app.use
 
 app.use(): This is a function in Express.js that is used to mount a function or a series of functions at a specific path. The function or series of functions will be executed whenever a request is made to that path or anything that starts with that path. These functions can be middleware that perform actions on the request and response objects, or they can be routing functions that end the HTTP request/response cycle by sending a response to the client.
