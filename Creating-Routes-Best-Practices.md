@@ -151,3 +151,17 @@ These comments show the HTTP method and path for the route, a description of wha
 In a real-world application, this router would be imported into another file and connected to an app instance using something like app.use('/api/contacts', router);. 
 This would mean that the routes defined in this router would actually be at the path '/api/contacts', 
 '/api/contacts/:id', etc.
+
+### Postman output of contacts
+
+#### /api/contacts get method
+<img width="751" alt="Screenshot 2023-06-29 at 2 07 17 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/c2d7b43d-7310-4387-a458-5d31554f2b57">
+
+### /api/contacts post method
+<img width="837" alt="Screenshot 2023-06-29 at 2 08 06 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/9de50495-6e46-4568-b2a0-caa39e66854a">
+
+### /api/contacts/:id update method
+<img width="730" alt="Screenshot 2023-06-29 at 2 08 37 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/496fcbcd-bfb5-4098-be2d-1fc5e4977195">
+
+### /api/contacts/:id delete method
+<img width="911" alt="Screenshot 2023-06-29 at 2 08 58 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/44765ab3-5c2c-4de9-8556-8788dccd24dc">
