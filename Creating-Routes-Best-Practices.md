@@ -99,6 +99,15 @@ module.exports = router;: This line makes the router object available to other f
 
 In summary, this code defines two endpoints for an API: one for getting the logged-in user (which will likely be expanded to include more logic in a real-world application) and another for authenticating a user and getting a token (which, again, would have more logic in an actual application).
 
+### Postman output of auth
+
+#### /api/auth get method
+<img width="801" alt="Screenshot 2023-06-29 at 1 58 00 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/acbb6588-ca08-43ec-89e3-43d3e5ac2c0a">
+
+#### /api/auth post method
+<img width="845" alt="Screenshot 2023-06-29 at 2 01 29 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/493e9a59-38ef-4520-84b6-a96b7643f5bb">
+
+
 ## explaining the contact.js
 Here's what each part of the code does:
 
