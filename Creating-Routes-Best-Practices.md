@@ -52,3 +52,25 @@ app.use('/api/auth', require('./routes/auth')): This line is saying "When a requ
 app.use('/api/contacts', require('./routes/contacts')): This line is saying "When a request starts with /api/contacts, use the routing rules defined in the ./routes/contacts module to handle it".
 
 Each of these routing modules (users, auth, contacts) is likely to define how to handle different kinds of requests (like GET, POST, PUT, DELETE, etc.) to different paths that start with their base path.
+
+# Explaining the users.js
+The comments in the code are giving additional information about the route:
+
+// @route POST api/users: This indicates the HTTP method (POST) and the URL endpoint (api/users) of the route.
+
+// @desc Register a user: This describes what the route is doing - in this case, registering a user.
+
+// @access Public: This denotes the access level of the route. In this case, 
+the route is accessible to the public - you don't need to be authenticated to access it.
+
+router.post('/', (req,res) => { res.send('Register a user'); });: 
+This line sets up an HTTP POST route handler at the root of the router. 
+When a POST request is made to the path that this router is mounted at (in this case, 
+it's suggesting the router will be mounted at api/users), this function is triggered. 
+The req and res parameters represent the HTTP request and response objects, respectively. 
+Right now, this function simply sends back a string response 'Register a user'. 
+In a complete implementation, this would contain logic to register a new user, 
+such as validating the request data and saving a new user to the database.
+Please note that in a real-world application, you'd typically see this route performing actions 
+such as validating input data, hashing passwords for security, and storing user information in a database. 
+This code is a simplified representation and only sends a static text response.
