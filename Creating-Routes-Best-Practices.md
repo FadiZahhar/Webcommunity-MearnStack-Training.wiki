@@ -22,5 +22,33 @@ By defining routes based on messages and filling those messages with the proper 
 Following the above best practice in creating our Contact Back End app you need to do the following.
 
 1. inside the Backend folder, create a new folder name it routes
-2. inside the routes folder, create 3 filews (auth.js,contacts.js,users.js)
+2. inside the routes folder, create 3 files (auth.js,contacts.js,users.js)
 3. before writing any code in these files, make sure that you are calling these routes on the server.js that you already created earlier.
+`
+// on server.js this is the code you wrote last time
+app.get('/',(req,res) => res.json({msg:'Welcome to Lebanese Web Community'}));
+// below this code you need to use these 3 new routes
+// Define Routes
+app.use('/api/users', require('./routes/users'));
+app.use('/api/auth', require('./routes/auth'));
+app.use('/api/contacts', require('./routes/contacts'));
+`
+you may find the final code of the server.js [here]
+
+## explaining the app.use
+
+app.use(): This is a function in Express.js that is used to mount a function or a series of functions at a specific path. The function or series of functions will be executed whenever a request is made to that path or anything that starts with that path. These functions can be middleware that perform actions on the request and response objects, or they can be routing functions that end the HTTP request/response cycle by sending a response to the client.
+
+'/api/users', '/api/auth', '/api/contacts': These are the base paths for different parts of your API. Any request that starts with these paths will be directed to the corresponding routing module. For example, if a client sends a request to http://yourserver.com/api/users, it will be handled by the code in your users routing module.
+
+require('./routes/users'), require('./routes/auth'), require('./routes/contacts'): These lines are loading the routing modules for the corresponding paths. The require() function is a built-in Node.js function that is used to import modules. In this case, it's importing modules that define how requests to different paths should be handled.
+
+So, to put it all together:
+
+app.use('/api/users', require('./routes/users')): This line is saying "When a request starts with /api/users, use the routing rules defined in the ./routes/users module to handle it".
+
+app.use('/api/auth', require('./routes/auth')): This line is saying "When a request starts with /api/auth, use the routing rules defined in the ./routes/auth module to handle it".
+
+app.use('/api/contacts', require('./routes/contacts')): This line is saying "When a request starts with /api/contacts, use the routing rules defined in the ./routes/contacts module to handle it".
+
+Each of these routing modules (users, auth, contacts) is likely to define how to handle different kinds of requests (like GET, POST, PUT, DELETE, etc.) to different paths that start with their base path.
