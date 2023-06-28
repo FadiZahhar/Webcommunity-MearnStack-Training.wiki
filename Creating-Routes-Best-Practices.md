@@ -16,3 +16,11 @@ When developing a backend for a web application, it's best to follow a set of be
 6. **Plan for future changes and extensions**: Using message-driven design can make it easier to extend your system in the future. If you need to add a new feature, you can often do so by simply adding a new message and its corresponding handler and route, without needing to modify existing code.
 
 By defining routes based on messages and filling those messages with the proper logic, you can create a well-structured, maintainable, and scalable backend for your application.
+
+## putting the theory into practice.
+
+Following the above best practice in creating our Contact Back End app you need to do the following.
+
+1. inside the Backend folder, create a new folder name it routes
+2. inside the routes folder, create 3 filews (auth.js,contacts.js,users.js)
+3. before writing any code in these files, make sure that you are calling these routes on the server.js that you already created earlier.
