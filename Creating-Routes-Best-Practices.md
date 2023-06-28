@@ -53,7 +53,7 @@ app.use('/api/contacts', require('./routes/contacts')): This line is saying "Whe
 
 Each of these routing modules (users, auth, contacts) is likely to define how to handle different kinds of requests (like GET, POST, PUT, DELETE, etc.) to different paths that start with their base path.
 
-# Explaining the users.js
+## Explaining the users.js
 The comments in the code are giving additional information about the route:
 
 // @route POST api/users: This indicates the HTTP method (POST) and the URL endpoint (api/users) of the route.
@@ -74,3 +74,64 @@ such as validating the request data and saving a new user to the database.
 Please note that in a real-world application, you'd typically see this route performing actions 
 such as validating input data, hashing passwords for security, and storing user information in a database. 
 This code is a simplified representation and only sends a static text response.
+
+## explaining the auth.js
+This code defines two API endpoints for an Express.js application using the Express Router. Here's what each part of the code does:
+
+const express = require('express');: This line uses Node.js's require function to import the Express.js module. Express.js is a web application framework for Node.js that simplifies various aspects of creating a web server, including handling HTTP requests and responses.
+
+const router = express.Router();: This line creates a new instance of an Express Router. Routers in Express.js are used to define groups of routes (endpoints) in your application.
+
+// @route GET api/auth...: These are comments describing the purpose of the following route handler. This is not standard across all JavaScript or Express applications, but it is a common practice to document your API endpoints. Here, @route shows the HTTP method (GET or POST) and the route's path, @desc provides a short description of the route's purpose, and @access specifies who can access this route (Public or Private).
+
+router.get('/', (req, res) => {...: This defines a route handler for HTTP GET requests. When the server receives a GET request at the path associated with this router (in your previous code snippet, this path would be /api/auth), it executes the provided function, which takes the request and response objects as arguments. The function simply responds with the string 'GET logged in user'.
+
+router.post('/', (req, res) => {...: This defines a route handler for HTTP POST requests. When the server receives a POST request at the path associated with this router, it executes the provided function, which responds with the string 'Log in user'.
+
+module.exports = router;: This line makes the router object available to other files in the Node.js application. When another file requires this one, they get this exported router object. This is how the routes defined here get connected to the main Express application in another file.
+
+In summary, this code defines two endpoints for an API: one for getting the logged-in user (which will likely be expanded to include more logic in a real-world application) and another for authenticating a user and getting a token (which, again, would have more logic in an actual application).
+
+## explaining the contact.js
+Here's what each part of the code does:
+
+const express = require('express');: 
+This line imports the Express.js library.
+
+const router = express.Router();: 
+This line creates a new router object, which can be used to add middleware and route handlers.
+
+router.get('/', (req,res) => { res.send('Get all users contacts'); });: 
+This is a route handler for a GET request at the path '/'. 
+When the server receives a GET request at this path, it sends the string 'Get all users contacts' as a response. 
+In a full implementation, this route would retrieve and return all contacts for a particular user.
+
+router.post('/', (req,res) => { res.send('Add new contact'); });: 
+This is a route handler for a POST request at the path '/'. 
+When the server receives a POST request at this path, 
+it sends the string 'Add new contact' as a response. 
+In a full implementation, this route would add a new contact to the database for a particular user.
+
+router.put('/:id', (req,res) => { res.send('Update contact'); });: 
+This is a route handler for a PUT request at the path '/:id'. The :id is a route parameter, 
+and its value can be accessed in the route handler with req.params.id. 
+When the server receives a PUT request at this path, it sends the string 'Update contact' as a response. 
+In a full implementation, this route would update the information for a specific contact.
+
+router.delete('/:id', (req,res) => { res.send('Delete contact'); });: 
+This is a route handler for a DELETE request at the path '/:id'. 
+Like the PUT route, the :id is a route parameter. 
+When the server receives a DELETE request at this path, 
+it sends the string 'Delete contact' as a response. In a full implementation, 
+this route would delete a specific contact.
+
+module.exports = router;: 
+This line exports the router object so it can be used in other parts of the application.
+
+The comments above each route (such as 
+// @route GET api/contacts) provide additional information about the route but don't affect how the code runs. 
+These comments show the HTTP method and path for the route, a description of what the route does, and the access level for the route.
+
+In a real-world application, this router would be imported into another file and connected to an app instance using something like app.use('/api/contacts', router);. 
+This would mean that the routes defined in this router would actually be at the path '/api/contacts', 
+'/api/contacts/:id', etc.
