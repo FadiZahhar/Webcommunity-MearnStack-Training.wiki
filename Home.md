@@ -5,3 +5,28 @@ All community meetings videos you can found them [here](https://vimeo.com/showca
 for any question do not hesitate to join the [whatsapp group](https://chat.whatsapp.com/L13QVy5mD6z1MAFbdJIqM4)
 
 or you can send an email to [Fadi Zahhar](mailto:info@wmvp.dev)
+
+## Course Prerequisites
+
+Before you start this course, there are a few things you need to have set up and be familiar with:
+
+Node.js Installation:
+This course requires you to have Node.js installed on your computer. Node.js is a JavaScript runtime that allows you to run JavaScript on your server or your computer.
+
+You can download Node.js from its official website: https://nodejs.org/
+Choose the version that is appropriate for your operating system (Windows, MacOS, Linux).
+Install Node.js by following the instructions in the installer.
+Understanding npm (Node Package Manager):
+npm is the default package manager for Node.js. It allows you to install, share, and distribute JavaScript code, and manage dependencies in your projects.
+
+You should understand basic npm commands such as npm init, npm install, npm update, and npm uninstall.
+Knowledge about how to use the package.json file, which is a document that gives the necessary information to npm that allows it to identify the project as well as handle the project's dependencies.
+Basic Knowledge of Git and GitHub:
+We will use Git, a free and open source distributed version control system, and GitHub, a web-based hosting service for version control and collaboration. They allow multiple people to work on projects at once.
+
+You should have a GitHub account, which you can create on https://github.com/.
+You should be familiar with the basic Git commands such as git clone, git add, git commit, git push, git pull, and git branch.
+Understanding the concept of repositories, branches, pull requests, and merges in GitHub will be advantageous.
+These prerequisites are essential to follow along with the course and participate in the exercises. If you're not comfortable with these topics, we recommend that you review them before starting the course.
+
+[reference for npm](https://www.youtube.com/watch?v=jHDhaSSKmB0&feature=youtu.be)
