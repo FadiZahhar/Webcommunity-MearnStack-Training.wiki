@@ -30,3 +30,4 @@ Understanding the concept of repositories, branches, pull requests, and merges i
 These prerequisites are essential to follow along with the course and participate in the exercises. If you're not comfortable with these topics, we recommend that you review them before starting the course.
 
 [reference for npm](https://www.youtube.com/watch?v=jHDhaSSKmB0&feature=youtu.be)
+[reference for github](https://www.youtube.com/watch?v=SWYqp7iY_Tc)
