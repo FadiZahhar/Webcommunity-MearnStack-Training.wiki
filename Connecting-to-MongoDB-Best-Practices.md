@@ -9,9 +9,11 @@ First, install the package with:
 npm install config
 Then, you can create a config folder in your project root directory, and inside the config folder, create a default.json file for default configurations:
 
+`
 {
   "mongoURI": "mongodb://localhost:27017/myapp"
 }
+`
 If you have any sensitive data that you don't want to commit to your repository, you can create a custom-environment-variables.json file, also in the config folder. This file maps the names of the environment variables to their locations in the configuration structure:
 
 {
