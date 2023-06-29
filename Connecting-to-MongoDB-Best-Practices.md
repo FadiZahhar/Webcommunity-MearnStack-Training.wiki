@@ -16,14 +16,16 @@ Then, you can create a config folder in your project root directory, and inside 
 `
 If you have any sensitive data that you don't want to commit to your repository, you can create a custom-environment-variables.json file, also in the config folder. This file maps the names of the environment variables to their locations in the configuration structure:
 
+`
 {
   "mongoURI": "MONGO_URI"
 }
+`
 In this case, the mongoURI configuration property will be loaded from the MONGO_URI environment variable.
 
 In your code, you can then use the config package to get the MongoDB connection string:
 
-
+`
 const mongoose = require('mongoose');
 const config = require('config');
 const db = config.get('mongoURI');
@@ -42,6 +44,8 @@ const connectDB = async () => {
     process.exit(1);
   }
 };
+
+`
 This approach gives you flexibility and keeps sensitive data out of your code. When deploying your app, you just need to ensure that the environment variables are properly set in the deployment environment. For local development, you could use a package like dotenv to manage your environment variables.
 
 you may find the repo for the following code [here]()
