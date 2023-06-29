@@ -24,7 +24,7 @@ Following the above best practice in creating our Contact Back End app you need 
 1. inside the Backend folder, create a new folder name it routes
 2. inside the routes folder, create 3 files (auth.js,contacts.js,users.js)
 3. before writing any code in these files, make sure that you are calling these routes on the server.js that you already created earlier.
-`
+```javascript
 // on server.js this is the code you wrote last time
 app.get('/',(req,res) => res.json({msg:'Welcome to Lebanese Web Community'}));
 // below this code you need to use these 3 new routes
@@ -32,7 +32,7 @@ app.get('/',(req,res) => res.json({msg:'Welcome to Lebanese Web Community'}));
 app.use('/api/users', require('./routes/users'));
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/contacts', require('./routes/contacts'));
-`
+```
 you may find the final code of the server.js [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/backend-routes/backend/server.js)
 you may find the branch of the routes best practices [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/tree/backend-routes/backend/routes)
 ## explaining the app.use
