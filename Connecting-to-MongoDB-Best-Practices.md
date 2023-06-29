@@ -47,4 +47,4 @@ const connectDB = async () => {
 ```
 This approach gives you flexibility and keeps sensitive data out of your code. When deploying your app, you just need to ensure that the environment variables are properly set in the deployment environment. For local development, you could use a package like dotenv to manage your environment variables.
 
-you may find the repo for the following code [here]()
+you may find the repo for the following code [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/tree/Connecting-MongoDB)
