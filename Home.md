@@ -41,4 +41,4 @@ These prerequisites are essential to follow along with the course and participat
 4. [Creating Server.js](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Creating-Server.js-file)
 5. [Routes-Best-Practices](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Creating-Routes-Best-Practices)
 6. [Connecting to Mongodb Best Practices](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Connecting-to-MongoDB-Best-Practices)
-7. [User Modal And Valication](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/User-Modal-and-Validation)
+7. [User Modal And Validation](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/User-Modal-and-Validation)
