@@ -62,7 +62,7 @@ The validationResult(req) function checks for validation errors in the request. 
 In conclusion, this application is a good starting point for handling user data with proper validation and sanitation in an Express.js application, and modeling the data with Mongoose for storage in MongoDB. This helps ensure that our application data is clean, consistent, and reliable.
 
 # Step by step Implementation
-
+## UserSchema Model Creation
 1. create on the root of the backend folder, a new folder name it models
 2. create a file with an uppercase U, User.js filename
 3. write the code below, please don't copy and paste try to write it and understand the syntax
@@ -124,3 +124,57 @@ In conclusion, this code is used to create a model for users
 in a MongoDB database using Mongoose in a Node.js application. 
 Each user has a name, email, password, and a date they were added to the database.
 
+## Implement a Middleware in the server.js
+1. go to server.js file at the root of the backend
+2. write the following line below the connect to the database
+
+```javascript
+// Connect Database
+connectDB();
+
+// Init Middleware
+app.use(express.json({extended:false}));
+```
+
+This line of code is initializing a piece of middleware for your Express.js application.
+
+`app.use(express.json({extended:false}));`
+
+Let's break it down:
+
+1. `app.use(...)`: `app.use()` is a method used to mount a function to the Express application at every request, regardless of the path or HTTP verb. Essentially, whenever a request is received by the application, the function provided to `app.use()` is run.
+
+2. `express.json({extended:false})`: This function is a built-in middleware function in Express. It parses incoming requests with JSON payloads and is based on `body-parser`. The `express.json()` function returns middleware that only parses JSON. When you pass `{extended: false}` as an option, you're telling it to use the querystring library when parsing URL-encoded data, which is what the URL-encoded data in HTTP requests typically is. This means that it will only support scalar JSON entities and won't support complex entities with nested structures.
+
+In summary, `app.use(express.json({extended:false}));` is an instruction to Express.js to use its built-in JSON middleware. This will automatically parse incoming JSON requests into JavaScript objects, making it much easier for your application to deal with.
+   
+So, after this line of code, for each incoming HTTP request, if the incoming request's Content-Type is `application/json`, then its JSON body will be parsed and set into `req.body` property, where `req` is the request object provided by Express.js.
+
+## Validate the inputs using express-validate
+1. open the routes/users.js 
+2. add the required libraries below the express.Router();
+```javascript
+const router = express.Router();
+// added the express validator check 
+const { check, validationResult } = require('express-validator/check');
+// adding the user model
+const User = require('../models/User');
+```
+3. use the check validator by adding an array [] as a second parameter with check method
+```javascript
+// @route   POST api/users
+// @desc    Register a user
+// @access Public
+router.post('/',[
+    check('name','name is required').not().isEmpty(),
+    check('email','Please include a valid email').isEmail(),
+    check('password','Please enter a password with 6 or more characters').isLength({min:6})
+], (req,res) => {
+    const errors = validationResult(req);
+    if(!errors.isEmpty()) {
+        return res.status(400).json({errors: errors.array()});
+    }
+    res.send('passed');
+});
+```
+## Results output to test code is worked.
