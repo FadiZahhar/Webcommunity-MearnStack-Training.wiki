@@ -23,7 +23,7 @@ If you have any sensitive data that you don't want to commit to your repository,
 ```
 In this case, the mongoURI configuration property will be loaded from the MONGO_URI environment variable.
 
-In your code, you can then use the config package to get the MongoDB connection string:
+In your code, you can then use the config package to get the MongoDB connection string
 
 ```javascript
 const mongoose = require('mongoose');
@@ -45,12 +45,13 @@ const connectDB = async () => {
   }
 };
 ```
+
 This approach gives you flexibility and keeps sensitive data out of your code. When deploying your app, you just need to ensure that the environment variables are properly set in the deployment environment. For local development, you could use a package like dotenv to manage your environment variables.
 
 you may find the repo for the following code [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Connecting-MongoDB/backend/config/db.js)
 
 ## Code explanation
-```
+
 Here's what each part does:
 
 ```javascript
