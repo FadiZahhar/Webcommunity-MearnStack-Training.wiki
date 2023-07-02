@@ -45,11 +45,20 @@ require('./routes/users'), require('./routes/auth'), require('./routes/contacts'
 
 So, to put it all together:
 
-app.use('/api/users', require('./routes/users')): This line is saying "When a request starts with /api/users, use the routing rules defined in the ./routes/users module to handle it".
+```javascript
+app.use('/api/users', require('./routes/users'))
+```
+This line is saying "When a request starts with /api/users, use the routing rules defined in the ./routes/users module to handle it".
 
-app.use('/api/auth', require('./routes/auth')): This line is saying "When a request starts with /api/auth, use the routing rules defined in the ./routes/auth module to handle it".
+```javascript
+app.use('/api/auth', require('./routes/auth'))
+```
+This line is saying "When a request starts with /api/auth, use the routing rules defined in the ./routes/auth module to handle it".
 
-app.use('/api/contacts', require('./routes/contacts')): This line is saying "When a request starts with /api/contacts, use the routing rules defined in the ./routes/contacts module to handle it".
+```javascript
+app.use('/api/contacts', require('./routes/contacts')) 
+```
+This line is saying "When a request starts with /api/contacts, use the routing rules defined in the ./routes/contacts module to handle it".
 
 Each of these routing modules (users, auth, contacts) is likely to define how to handle different kinds of requests (like GET, POST, PUT, DELETE, etc.) to different paths that start with their base path.
 
@@ -64,7 +73,7 @@ The comments in the code are giving additional information about the route:
 the route is accessible to the public - you don't need to be authenticated to access it.
 
 ```javascript
-router.post('/', (req,res) => { res.send('Register a user'); });: 
+router.post('/', (req,res) => { res.send('Register a user'); });
 ```
 
 This line sets up an HTTP POST route handler at the root of the router. 
