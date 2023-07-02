@@ -69,7 +69,16 @@ last time we added the following code on the routes/users.js
 
 to continue you need to do the following
 
-1. import the jwt library and the config file at the top
+1. add a jwtsecre in the backend\config\default.json
+
+```json
+{
+    "mongoURI": "mongodb+srv://fnzahhar:P@ssword@123@cluster0.mqnpp.mongodb.net/",
+    "jwtSecret": "secret"
+}
+```
+
+2. import the jwt library and the config file at the top
 
 ```javascript
 const router = express.Router();
@@ -79,14 +88,14 @@ const jwt = require('jsonwebtoken');
 const config = require('config');
 ```
 
-2. remove the temporary message User Saved
+3. remove the temporary message User Saved
 
 ```javascript
 // temperory message to test it out
         res.send('User saved');
 ```
 
-3. replaced with a payload variable
+4. replaced with a payload variable
 ```javascript
 const payload = {
     user: {
@@ -96,7 +105,7 @@ const payload = {
 ```
 The payload is the data that you want to include in the token. In this case, the payload is an object that contains a user object, which in turn contains an id property. The id is set to user.id, presumably the ID of the user for whom the token is being created.
 
-4. create the jwt by using the following method
+5. create the jwt by using the following method
 
 ```javascript
 jwt.sign(payload, config.get('jwtSecret'), {
@@ -109,7 +118,7 @@ The second argument is the secret key for signing the token. In this case, the s
 
 The third argument is an options object where you can set additional JWT options. Here, expiresIn: 360000 is used to set the token to expire in 360,000 seconds (or 100 hours).
 
-5. add the catch error method at the end
+6. add the catch error method at the end
 
 ```javascript
 (err, token) => {
