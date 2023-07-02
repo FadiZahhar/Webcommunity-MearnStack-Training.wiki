@@ -114,6 +114,7 @@ and it will log an appropriate message to the console whether the connection was
 ```
 
 ## changes added to the server.js
+
 ```javascript
 /* 
 * This line imports the Express.js library, 
@@ -133,8 +134,6 @@ const app = express();
 
 // Connect Database
 connectDB();
-
-
 ```
 adding the config db and calling it to connect to the database.
 
