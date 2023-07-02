@@ -69,7 +69,7 @@ last time we added the following code on the routes/users.js
 
 to continue you need to do the following
 
-1. add a jwtsecre in the backend\config\default.json
+1. add a jwtSecret in the backend\config\default.json
 
 ```json
 {
