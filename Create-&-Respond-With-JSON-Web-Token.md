@@ -38,7 +38,6 @@ Overall, this code is creating a JWT that includes the user's ID in its payload 
 last time we added the following code on the routes/users.js 
 
 ```javscript
-// destrcuture 
     const {name, email, password } = req.body;
     try {
         let user = await User.findOne({email});
