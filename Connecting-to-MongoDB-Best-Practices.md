@@ -111,7 +111,6 @@ as it signals to the calling script or tool that something went wrong.
 
 In summary, this function is used to connect to a MongoDB database using Mongoose, 
 and it will log an appropriate message to the console whether the connection was successful or an error occurred.
-```
 
 ## changes added to the server.js
 
