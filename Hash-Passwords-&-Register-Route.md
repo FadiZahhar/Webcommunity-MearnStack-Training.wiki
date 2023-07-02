@@ -120,3 +120,6 @@ catch(err) {
 }
 
 ```
+
+## Results output to test code is worked.
+in progress
