@@ -130,6 +130,18 @@ The third argument is an options object where you can set additional JWT options
 
 The fourth argument to jwt.sign() is a callback function which gets executed after the JWT is created. If an error occurred during the token creation, this function will throw the error. If no error occurred, it will send the created JWT back to the client as a JSON response.
 
+the jwt.sign complete code is the following 
+```javascript
+jwt.sign(payload, config.get('jwtSecret'),{
+            expiresIn: 360000
+        },
+        (err,token) => {
+            if(err) throw err;
+            res.json({token});
+        }
+        );
+```
+
 reference of the code is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Create-And-Respond-With-Json-Web-Token/backend/routes/users.js)
 
 ## Results output to test code is worked.
