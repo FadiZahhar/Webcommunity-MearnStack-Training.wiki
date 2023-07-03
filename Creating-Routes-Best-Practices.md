@@ -87,6 +87,8 @@ Please note that in a real-world application, you'd typically see this route per
 such as validating input data, hashing passwords for security, and storing user information in a database. 
 This code is a simplified representation and only sends a static text response.
 
+you may find the code reference [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/backend-routes/backend/routes/users.js)
+
 ### postman output of the users
 
 #### api/users
