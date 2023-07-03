@@ -136,4 +136,6 @@ connectDB();
 ```
 adding the config db and calling it to connect to the database.
 
+you may find the code reference [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Connecting-MongoDB/backend/server.js)
+
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
