@@ -78,27 +78,51 @@ user authentication system implemented in a Node.js application using the Expres
 
 Here is a brief explanation of the code:
 
-router.post('/',[...], async (req,res) => {...}: This is setting up a POST endpoint at the root route of the server ('/'). When a POST request is sent to this route, the function defined within the router.post method is executed.
+```javascript
+router.post('/',[...], async (req,res) => {...}
+```
+This is setting up a POST endpoint at the root route of the server ('/'). When a POST request is sent to this route, the function defined within the router.post method is executed.
 
 The second argument to router.post is an array of middleware functions that are executed before the final callback function.
 
-check('email','Please include a valid email').isEmail(): Checks if the 'email' field in the request is a valid email. If it's not, the message 'Please include a valid email' is added to the error object.
+```javascript
+check('email','Please include a valid email').isEmail()
+```
+Checks if the 'email' field in the request is a valid email. If it's not, the message 'Please include a valid email' is added to the error object.
 
-check('password','Password is required').exists(): Checks if the 'password' field in the request exists. If it's not, the message 'Password is required' is added to the error object.
+```javascript
+check('password','Password is required').exists()
+```
+Checks if the 'password' field in the request exists. If it's not, the message 'Password is required' is added to the error object.
 
-const errors = validationResult(req);: Gathers the result of the validations that were performed on the request data by the middleware functions.
+```javascript
+const errors = validationResult(req);
+```
+Gathers the result of the validations that were performed on the request data by the middleware functions.
 
-if(!errors.isEmpty()) {...}: Checks if there are any validation errors. If there are, a response with status 400 is sent and the array of errors in JSON format.
+```javascript
+if(!errors.isEmpty()) {...}
+```
+Checks if there are any validation errors. If there are, a response with status 400 is sent and the array of errors in JSON format.
 
 let user = await User.findOne({email}); ...: Searches the database for a user with the email provided in the request. User is a mongoose model.
 
-const isMatch = await bcrypt.compare(password, user.password); ...: Compares the password in the request with the hashed password in the database using bcrypt.
+```javascript
+const isMatch = await bcrypt.compare(password, user.password)...;
+```
+Compares the password in the request with the hashed password in the database using bcrypt.
 
-const payload = {...} and jwt.sign(payload, config.get('jwtSecret'),{...}: Creates a payload object and then signs it with JWT, creating a token. This token can then be used for user authentication.
+```javascript
+const payload = {...} and jwt.sign(payload, config.get('jwtSecret'),{...}
+```
+Creates a payload object and then signs it with JWT, creating a token. This token can then be used for user authentication.
 
 The catch block at the end is for error handling. If there's an error in the try block, it will be logged and a response with status 500 and the message 'Server Error' will be sent.
 
-module.exports = router;: The router object is exported, allowing it to be used by other parts of the application.
+```javascript
+module.exports = router;
+```
+The router object is exported, allowing it to be used by other parts of the application.
 
 In summary, this endpoint is a part of a login system. It validates the user's input, checks the user's credentials, and if they are valid, it responds with a JWT token. This token can then be used to authenticate future requests from the client.
 
