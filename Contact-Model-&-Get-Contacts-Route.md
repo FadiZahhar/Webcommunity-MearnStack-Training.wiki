@@ -1,4 +1,4 @@
-## creating the contact model
+## Creating the contact model
 
 1. create a new file in the models folder /backend/models/contact.js (name it contact.js)
 2. in the contact.js file add the following code
@@ -35,7 +35,7 @@ const ContactSchema = mongoose.Schema({
 module.exports = mongoose.modelNames('contact',ContactSchema);
 ```
 
-## explaining the Contact model
+## Explaining the Contact model
 This code is defining a Mongoose schema and model for a "Contact". Mongoose is an Object Data Modeling (ODM) library for MongoDB and Node.js. It manages relationships between data, provides schema validation, and is used to translate between objects in code and the representation of those objects in MongoDB.
 
 Here's what each part of the code is doing:
@@ -116,5 +116,8 @@ The try...catch block is used for error handling. If an error occurs while attem
 In summary, this endpoint retrieves all contacts associated with the currently logged-in user from the database and sends them to the client as a JSON response, sorted by date in descending order. The auth middleware ensures that only logged-in users can access this endpoint.
 
 code reference is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Contact-Modals-And-Contacts-Route/backend/models/Contact.js)
+
+## trying the code on postman
+in progress
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
