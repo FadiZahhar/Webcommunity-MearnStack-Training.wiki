@@ -146,7 +146,12 @@ reference of the code is [here](https://github.com/FadiZahhar/Webcommunity-Mearn
 
 ## Results output to test code is worked.
 
-in progress
+if you tried the user post to register a user, you will find a token as an output
+
+<img width="1204" alt="Screenshot 2023-07-04 at 6 42 05 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/fa5043df-aa78-44e6-b15c-52214cfd7c34">
+
+you may find the postman collection here
+[Create-&-Respond-With-JSON-Web-Token.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11950945/Create-.-Respond-With-JSON-Web-Token.postman_collection.json.zip)
 
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
