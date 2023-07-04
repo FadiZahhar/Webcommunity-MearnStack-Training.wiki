@@ -209,4 +209,8 @@ This would mean that the routes defined in this router would actually be at the 
 ### /api/contacts/:id delete method
 <img width="911" alt="Screenshot 2023-06-29 at 2 08 58 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/44765ab3-5c2c-4de9-8556-8788dccd24dc">
 
+You may download and unzip the postman collection here
+[Routes-Best-Practices.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11947213/Routes-Best-Practices.postman_collection.json.zip)
+
+
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
