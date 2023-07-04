@@ -181,16 +181,32 @@ router.post('/',[
 reference for code is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/User-Modal-And-Validation/backend/models/User.js);
 
 ## Results output to test code is worked.
-if you try to use the users/get method to login you will notice the following out indicating an error of missing arguments
+if you try to use the users/post method to login you will notice the following out indicating an error of missing arguments
 <img width="901" alt="Screenshot 2023-07-04 at 12 09 22 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/7d95742f-fd30-4507-82de-2051ae4b56ca">
 
-click on the headers of the postman and fill the keys with the missed values to bypass the validation
+click on the headers and set the Content-Type to application/json and click on the Body and set it to raw and fill the following json
 
-<img width="739" alt="Screenshot 2023-07-04 at 12 23 33 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/73c42739-9d4d-4336-a996-f54d590b4caa">
+```json
+{
+	"name": "Fadi Zahhar",
+	"email": "fnzahhar@gmail.com",
+	"password": "password"
+}
+```
+
+once you click send you will find the following passed message
+
+
 
 you may find the postman collection here
 
-[User-Modal-and-Validation.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11947508/User-Modal-and-Validation.postman_collection.json.zip)
+![Screenshot 2023-07-04 at 5 48 29 PM](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/b897b3bb-b759-4bb2-ae3f-6c3f73e2cc0d)
+
+
+also you may find the postman collection here
+[User-Model-And-Validation.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11950506/User-Model-And-Validation.postman_collection.json.zip)
+
+
 
 
 
