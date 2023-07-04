@@ -120,10 +120,20 @@ catch(err) {
 }
 
 ```
+reference for code is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/tree/Hash-Password-And-RegisterRoute);
 
 ## Results output to test code is worked.
-in progress
+if you tried the code for once you will find the following results.
 
-reference for code is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/tree/Hash-Password-And-RegisterRoute);
+<img width="785" alt="Screenshot 2023-07-04 at 6 31 26 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/c46af07b-4fcc-4ce4-a369-bc89ce310337">
+
+if you send the same request for the next time this is the result
+
+<img width="709" alt="Screenshot 2023-07-04 at 6 31 42 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/ff1794e5-c24a-48fa-9ffb-487a34b1b7b0">
+
+
+you may download the postman collection here
+[Hash-Password-And-Register-Routes.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11950821/Hash-Password-And-Register-Routes.postman_collection.json.zip)
+
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
