@@ -105,6 +105,24 @@ In summary, this endpoint is used to retrieve the data of the authenticated user
 
 code reference is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Auth-Middleware-and-protecting-routes/backend/middleware/auth.js)
 ## code test in postman
-in progress
+the idea is to use the auth middleware to loged in user.
+
+so we will use the get method of api/users to check if the user is loged in and not.
+
+the auth will make sure that the user is loged in or not, we will use the x-auth-token parameter in the header of the postman, and paste the token received while we register 
+
+<img width="901" alt="Screenshot 2023-07-05 at 11 44 26 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/e4d49921-20fc-400f-94bf-87367c28835c">
+
+if the token is correct we will have the user details
+
+<img width="857" alt="Screenshot 2023-07-05 at 11 40 57 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/25a97431-a03e-4cc2-b498-5630409aaaa5">
+
+in case we changed any value on the token we will have a message that indicate token is not valid
+
+<img width="1147" alt="Screenshot 2023-07-05 at 11 41 42 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/cf9c624c-e218-4b93-94c7-be763c8734b8">
+
+you may find the postman collection here
+[Auth Middleware & Protecting Routes.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11955861/Auth.Middleware.Protecting.Routes.postman_collection.json.zip)
+
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
