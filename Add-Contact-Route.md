@@ -66,6 +66,44 @@ In summary, this endpoint allows an authenticated user to add a new contact to t
 you can find the code reference [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Add-Contact-Route/backend/routes/contacts.js)
 
 ## testing the add contact api in postman
-in progress
+to be able to test the api/contacts post method to add a new contact
+
+you need to make sure that the headers have 2 parameters
+
+1. the Content-type = application/json
+2. the x-auth-token = to the logged in user token
+
+in case any of these headers are missing you may not proceed with the test
+
+<img width="931" alt="Screenshot 2023-07-05 at 1 16 35 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/ac47d04b-9093-4928-814a-cfc0eff70947">
+
+also you may fill the body as following
+
+```json
+{
+    "name":"Fadi Zahhar",
+    "email":"info@wmvp.dev",
+    "phone": "961-3-706663",
+    "type": "professional"
+}
+```
+the output will be like this
+<img width="711" alt="Screenshot 2023-07-05 at 1 16 25 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/b5ba7067-4dbd-40b2-b18a-3c7a6cbbc5e6">
+
+if you changed the body like the following as example without the type parameter, the default type should be personal
+```json
+{
+    "name":"newname",
+    "email":"fnzahhar@gmail.com",
+    "phone": "961-3-706664",
+}
+```
+the output will be like this
+
+<img width="527" alt="Screenshot 2023-07-05 at 1 17 38 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/ca9f16df-08a6-4389-a9db-aaa44bd55cad">
+
+you may find the postman collection here 
+[Add Contact Route.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11956822/Add.Contact.Route.postman_collection.json.zip)
+
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
