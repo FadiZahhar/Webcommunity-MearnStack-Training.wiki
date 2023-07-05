@@ -103,6 +103,35 @@ code reference is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-T
 
 ## trying the endpoints using postman
 
-in progress
+to be able to test the update put /api/contacts
+
+you need to make sure that the headers have the Content-Types as application/json and the user-auth-token with the loged in user
+
+<img width="847" alt="Screenshot 2023-07-05 at 2 25 51 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/0572fa54-2a78-42d6-96d2-cc9d57249215">
+
+in the /api/contact you need to add the /id in our case the created user with the id of 64a543381e88731ee9d60347
+
+<img width="350" alt="Screenshot 2023-07-05 at 2 24 58 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/c4d06473-0447-437e-97d9-6cb421717423">
+
+you may select what field you want to update on the body, in our case we will update the phone number
+
+```json
+{
+    "phone":"961-3-706664"
+}
+```
+
+<img width="715" alt="Screenshot 2023-07-05 at 2 27 58 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/0766407f-1bfa-44f1-975e-684fa3413039">
+
+once you send the request an updated values will be shown with the new updated phone number
+
+to delete a record and user /api/contacts/:id you may do the same steps of the update, but no need to add any value on the body,
+the output of the delete will be the following
+
+<img width="864" alt="Screenshot 2023-07-05 at 2 29 08 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/83bf98ff-cb19-4b75-8fc5-6283a54e77db">
+
+you may find the postman collection here 
+[Contact Update & Delete Routes.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11957419/Contact.Update.Delete.Routes.postman_collection.json.zip)
+
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
