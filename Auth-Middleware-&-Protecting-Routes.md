@@ -122,7 +122,8 @@ in case we changed any value on the token we will have a message that indicate t
 <img width="1147" alt="Screenshot 2023-07-05 at 11 41 42 AM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/cf9c624c-e218-4b93-94c7-be763c8734b8">
 
 you may find the postman collection here
-[Auth Middleware & Protecting Routes.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11955861/Auth.Middleware.Protecting.Routes.postman_collection.json.zip)
+[Auth Middleware & Protecting Routes.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11955899/Auth.Middleware.Protecting.Routes.postman_collection.json.zip)
+
 
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
