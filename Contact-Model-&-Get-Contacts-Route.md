@@ -32,7 +32,7 @@ const ContactSchema = mongoose.Schema({
     }
 });
 
-module.exports = mongoose.modelNames('contact',ContactSchema);
+module.exports = mongoose.model('contact',ContactSchema);
 ```
 
 ## Explaining the Contact model
@@ -118,6 +118,21 @@ In summary, this endpoint retrieves all contacts associated with the currently l
 code reference is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Contact-Modals-And-Contacts-Route/backend/models/Contact.js)
 
 ## trying the code on postman
-in progress
+to test the get/contacts api , if you send a request without x-auth-token in the header you will have the following message
+
+<img width="748" alt="Screenshot 2023-07-05 at 12 55 30 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/5a37ff2a-6823-4a98-84f4-cb8d295916b4">
+
+since get all contacts need authorization using the auth, jwt token, you need to login to have a token, then pass this token in the headers of a parameter x-auth-tokem 
+
+using the api/users post method to login to have a token
+<img width="1221" alt="Screenshot 2023-07-05 at 12 57 16 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/1122ec5f-5ed6-4a08-a109-62aa185727b2">
+
+pass the received token on the headers and send the request you will find the following empty array, since we didn't add any contacts for now
+
+<img width="957" alt="Screenshot 2023-07-05 at 1 00 27 PM" src="https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/35c37227-5a93-41fe-976a-d77098ea8953">
+
+you can find the postman collection here 
+[Contact Model & Get Contacts Route.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11956651/Contact.Model.Get.Contacts.Route.postman_collection.json.zip)
+
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
