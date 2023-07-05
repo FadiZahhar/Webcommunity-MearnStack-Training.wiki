@@ -50,6 +50,7 @@ This piece of code is a custom middleware function in an Express.js application 
 
 In short, this middleware is responsible for checking if the request includes a JWT in the 'x-auth-token' header, verifying this token, and if it's valid, making the user's details available in the `req.user` object. If the token is missing or invalid, the request is rejected with a 401 status.
 
+to understand the JWT Token how it works differently from sessions please watch the video [here](https://www.youtube.com/watch?v=hoBSjmrwF1k)
 ## Consuming the auth middleware
 since we developed the middleware we can use it on the user get method (loged IN)
 
