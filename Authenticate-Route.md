@@ -129,6 +129,30 @@ In summary, this endpoint is a part of a login system. It validates the user's i
 code reference is [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/blob/Authenticate-Routes/backend/routes/auth.js)
 
 ## code test using Postman
-in progress
+what we are trying to do is to test the /api/auth
+
+so we make sure that the header is set as Content-Type application/json and the body as following
+
+```json
+{
+    "email":"fnzahhar@gmail.com",
+    "password":"password1"
+}
+```
+
+if we put a wrong user name and password you will have the following output
+![Screenshot 2023-07-05 at 11 02 05 AM](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/a557954e-e30a-4bca-aaff-8a43b39f6089)
+
+if you missed any of the body parameters like email and password, the express-validation dependency will work and send you the following errors list as an array of errors
+
+![Screenshot 2023-07-05 at 11 17 06 AM](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/09bc12c7-0dfe-4598-9b68-820839bab596)
+
+if you put the exact username and password that is already registered from the previous /api/users/ than you will have a token to login
+
+![Screenshot 2023-07-05 at 11 21 42 AM](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/64e116a0-1b64-486d-9740-5c5caf387844)
+
+you may download the collection to test it here
+[Authenticate Route.postman_collection.json.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/11955662/Authenticate.Route.postman_collection.json.zip)
+
 
 [back to home page](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki)
