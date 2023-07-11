@@ -2,7 +2,7 @@
 
 ## installing the dependencies
 
-## creating the missed Files and Folders.
+## creating the  Folders.
 
 1. Create the following folders inside the frontend folder
 
@@ -49,3 +49,17 @@ Here's what might be inside the `public` folder:
 These files are usually left untouched during the development process. The only file you might modify is `index.html`, for example to set the page title, add meta tags or link external stylesheets or scripts.
 
 Note: All files inside the `public` folder will be copied into the `build` folder unchanged during the build process when you run `npm run build`. These files won't be processed by Webpack and will maintain their file names, so they can be referenced in the code by their actual names.
+
+## Creating the Files
+
+inside the src folder create the following empty files
+
+```
+frontend/src/index.js
+frontend/src/App.js
+frontend/src/App.css
+```
+
+download the following zip files, and add them in the public folder 
+[Archive.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/12013960/Archive.zip)
+
