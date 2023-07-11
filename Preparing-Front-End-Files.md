@@ -1,8 +1,63 @@
 ## Preparing the package.json
+1. in the backend folder at tthe package.json make sure that the script:{} is as following
 
-## installing the dependencies
+```json
+"scripts": {
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "client": "npm start --prefix ../frontend",
+    "clientinstall": "npm install --prefix ../frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  }
+```
 
-## creating the  Folders.
+we added the client with npm start --prefix ../frontend
+
+The command `npm start --prefix ../frontend` tells npm to run the `start` script located in the `package.json` file within the `frontend` directory, which is located one directory up from the current location.
+
+Let's break it down:
+
+1. `npm start`: This command runs the `start` script that is specified in the `package.json` file. It's commonly used to start a local development server for a JavaScript application.
+
+2. `--prefix ../frontend`: The `--prefix` option tells npm to change the directory before executing the command. In this case, it's changing to the `frontend` directory that is one level up from the current directory.
+
+So, this command is helpful when you want to start a JavaScript application that's located in a different directory without having to manually navigate (cd) to that directory first.
+
+also we added "clientinstall": "npm install --prefix ../frontend",
+you need to execute the npm run clientinstall in the backend folder so it will install all front end dependencies
+
+at the end we added the following
+dev": "concurrently \"npm run server\" \"npm run client\""
+
+This line of code is a script within a `package.json` file for a Node.js application, specifically a script named `dev`. This script is using a package called `concurrently` to run two commands at the same time. 
+
+The `concurrently` package is often used in a development environment where you might want to run a server and a client at the same time. This saves you from having to open two separate terminal windows to run both processes. 
+
+Let's break down the script:
+
+1. `concurrently`: This is the npm package that is being used to run multiple commands concurrently (at the same time).
+
+2. `\"npm run server\"`: This is the first command that is being run. It runs the script named `server` that should be defined elsewhere in the `package.json` file.
+
+3. `\"npm run client\"`: This is the second command that is being run. It runs the script named `client` that should also be defined elsewhere in the `package.json` file.
+
+In order for this script to work, there must be `server` and `client` scripts defined in the `scripts` section of your `package.json` file. 
+
+Here's an example of what this might look like:
+
+```json
+"scripts": {
+  "server": "nodemon server.js",
+  "client": "npm start --prefix client",
+  "dev": "concurrently \"npm run server\" \"npm run client\""
+}
+```
+
+In this example, `npm run server` starts the server using `nodemon`, which automatically restarts the server whenever file changes in the directory are detected. `npm run client` starts the client side application (usually a React application), with `--prefix client` indicating that the client side code is in a subdirectory called `client`.
+
+So, when you run `npm run dev`, it will start both the server and client at the same time, in the same terminal, which can be very useful for full-stack JavaScript development.
+
+## creating the Frontend Folders.
 
 1. Create the following folders inside the frontend folder
 
@@ -50,7 +105,7 @@ These files are usually left untouched during the development process. The only 
 
 Note: All files inside the `public` folder will be copied into the `build` folder unchanged during the build process when you run `npm run build`. These files won't be processed by Webpack and will maintain their file names, so they can be referenced in the code by their actual names.
 
-## Creating the Files
+## Creating the Front end Files
 
 inside the src folder create the following empty files
 
@@ -657,3 +712,9 @@ This is a comprehensive CSS stylesheet that is styling an entire website or web 
     This is a media query to adjust styles for screen sizes of 700px or less. These are mobile styles that take effect when the screen size is small.
 
 These are the primary components of this CSS file. It provides a good example of how to structure a CSS file for a modern web application, with custom properties, reset styles, typography styles, component styles, utility classes, and responsive styles.
+
+once all code added. you may open the terminal and go to the backend folder and run 
+```
+npm run dev
+```
+you will notice that both backend and front end will start
