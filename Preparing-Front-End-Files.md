@@ -63,3 +63,81 @@ frontend/src/App.css
 download the following zip files, and add them in the public folder 
 [Archive.zip](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/files/12013960/Archive.zip)
 
+## Filling index.js
+Write the following to frontend/src/index.js
+
+```javascript
+import React from 'react';
+import ReactDOM from 'react-dom';
+import App from './App';
+
+ReactDOM.render(<App />, document.getElementById('root'));
+```
+
+### index.js explained
+Sure! Let's go through the code line by line:
+
+1. `import React from 'react';`
+   
+   This line is importing the React library into your file so you can use its functionality. After the release of React 17 and with the new JSX Transform, you might not need to import React explicitly in every file anymore, but it depends on your project setup and React version.
+
+2. `import ReactDOM from 'react-dom';`
+
+   This line is importing the ReactDOM library. ReactDOM provides DOM-specific methods that can be used at the top level of your app. It's mostly used for rendering components into the DOM.
+
+3. `import App from './App';`
+
+   This line is importing the `App` component from the `App.js` file located in the same directory as this file. The `App` component is usually the top-level component in a React application.
+
+4. `ReactDOM.render(<App />, document.getElementById('root'));`
+
+   This line uses the `ReactDOM.render()` method to render the `App` component into a DOM element with the id of 'root'. In most cases, this 'root' element is defined in the `index.html` file in the public directory, and it's the div where your entire React application lives.
+
+   `<App />` is a JSX syntax that represents the `App` component. JSX looks like HTML but is actually JavaScript. React uses JSX for templating instead of regular JavaScript. It's not necessary to use it, but it helps in understanding the code as it is visually easier and also it allows you to write HTML-like syntax.
+
+So in summary, this code is a basic setup for a React application where it imports necessary libraries and the main App component, then renders the App component into the root element in the actual DOM.
+
+### Filling App.js
+
+Write the following code
+
+```javascript
+import React from 'react';
+
+import './App.css';
+
+const App = () => {
+  return (
+    <h1>Front end ready</h1>
+  );
+};
+
+export default App;
+```
+
+### App.js explained
+
+Certainly! Let's break down this piece of code line by line:
+
+1. `import React from 'react';`
+
+   This line is importing the React library into your file. This allows you to use React's functions and components. However, with the new JSX Transform introduced in React 17, it's not always necessary to import React explicitly in every file, depending on your setup.
+
+2. `import './App.css';`
+
+   This line is importing a CSS file named `App.css` that's located in the same directory as this file. The CSS rules in `App.css` will be applied to this component. This is one way to add styling to your React components.
+
+3. `const App = () => {`
+
+   This line is defining a new function component named `App`. This component is a JavaScript function that returns a React element. Function components are simpler and easier to test and understand than class components. They're also more flexible, thanks to hooks.
+
+4. `return (<h1>Front end ready</h1>);`
+
+   Inside the `App` function, there's a `return` statement. This statement returns a React element, which is a lightweight description of what to render. In this case, the `App` component is rendering a `h1` HTML tag with the text "Front end ready".
+
+5. `export default App;`
+
+   This line is exporting the `App` function as the default export of this module. When you `import` from this file, the default export is what you get by default unless you specify a named import. By convention, the main component in a file is often exported as the default.
+
+So in summary, this code is defining a simple React function component named `App` that renders a header text "Front end ready". The component is styled with the rules defined in `App.css`, and the component is exported so that it can be imported and used in other parts of the application.
+
