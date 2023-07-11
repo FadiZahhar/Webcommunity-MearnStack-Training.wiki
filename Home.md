@@ -54,7 +54,7 @@ These prerequisites are essential to follow along with the course and participat
 ## Order of the documentation to work with (FrontEnd React)
 
 ### React Interface and Basic Functionality
-1. Preparing Front end Files()
+1. [Preparing Front end Files](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Preparing-Front-End-Files)
 2. Navbar And Router Setup
 3. Contacts Context And Global State
 4. Contacts And ContactItem Components
