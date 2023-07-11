@@ -718,3 +718,16 @@ once all code added. you may open the terminal and go to the backend folder and 
 npm run dev
 ```
 you will notice that both backend and front end will start
+
+Please note that the front end dependencies are 2 years old and use node version 14, you may have the latest version of nodejs and this will break your app for not working.
+
+to be able to use a node versioning , you need to use nvm to select the node version to run the code and the command is 
+```
+nvm use 14
+```
+
+if you don't have nvm installed on your machine, please see the following [article](https://heynode.com/tutorial/install-nodejs-locally-nvm/) what is nvm and how to install it and use it in your machine.
+
+in case everything works you will find the following output on your localhost:3000
+
+![Screenshot 2023-07-11 at 2 46 35 PM](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/assets/8089881/dff16647-f35a-4b91-8b5e-45872f0db7a8)
