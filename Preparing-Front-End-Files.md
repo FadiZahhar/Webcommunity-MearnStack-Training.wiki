@@ -5,10 +5,13 @@
 ## creating the missed Files and Folders.
 
 1. Create the following folders inside the frontend folder
+
+```
 /src
 /public
+```
 
-### Folder explination
+### Folder explanation
 The `src` folder in a React.js project is where you typically keep your source code.
 
 When you create a new project using Create React App, a command-line tool for setting up a new React.js project, it automatically generates a `src` directory for you, along with a few other files and directories. Here's a breakdown of what might be inside:
