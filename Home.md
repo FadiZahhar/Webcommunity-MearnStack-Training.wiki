@@ -49,3 +49,35 @@ These prerequisites are essential to follow along with the course and participat
 12. [Contact Model and Get Contact Route](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Contact-Model-&-Get-Contacts-Route)
 13. [Add Contact Route](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Add-Contact-Route)
 14. [Contact Update and Delete Routes](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Contact-Update-&-Delete-Routes)
+
+
+## Order of the documentation to work with (FrontEnd React)
+
+### React Interface and Basic Functionality
+1. Setup React & Concurrently
+2. Navbar And Router Setup
+3. Contacts Context And Global State
+4. Contacts And ContactItem Components
+5. ContactForm Component
+6. Delete Contact From UI
+7. Set And Clear Current Contact
+8. Edit And Update Contact Action
+9. Contact Filter Form And State
+10. Basic Add And Delete Animation
+
+### React/Express Authentication
+11. Auth Context & Initial State
+12. Register & Login Forms
+13. Alert Context, State & Component
+14. User Registration
+15. Load User And Set Token
+16. User Login
+17. Logout & Navbar
+18. PrivateRoute Component
+
+### Contacts API Integration And Deploy
+19. Add Contact
+20. Get Clear Contacts
+21. Delete Contacts
+22. Update Contacts
+23. Prepare and Deploy to Vercel
