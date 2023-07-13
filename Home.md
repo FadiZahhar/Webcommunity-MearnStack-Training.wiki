@@ -55,8 +55,8 @@ These prerequisites are essential to follow along with the course and participat
 
 ### React Interface and Basic Functionality
 1. [Preparing Front end Files](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Preparing-Front-End-Files)
-2. Navbar And Router Setup
-3. Contacts Context And Global State
+2. [Navbar And Router Setup](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Navbar-And-Router-Setup)
+3. [Contacts Context And Global State](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Contacts-Context-And-Global-State)
 4. Contacts And ContactItem Components
 5. ContactForm Component
 6. Delete Contact From UI
