@@ -147,7 +147,6 @@ const addContact = contact => {
 ```javascript
 return (
         <ContactContext.Provider value={{
-            contacts: state.contacts
             contacts: state.contacts,
             addContact
         }}>
