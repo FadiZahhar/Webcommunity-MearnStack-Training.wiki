@@ -60,7 +60,7 @@ These prerequisites are essential to follow along with the course and participat
 4. [Contacts And ContactItem Components](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Contacts-And-ContactItem-Components)
 5. [ContactForm Component](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/ContactForm-Component)
 6. [Delete Contact From UI](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Delete-Contact-From-UI)
-7. Set And Clear Current Contact
+7. [Set And Clear Current Contact](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Set-And-Clear-Current-Contact)
 8. Edit And Update Contact Action
 9. Contact Filter Form And State
 10. Basic Add And Delete Animation
