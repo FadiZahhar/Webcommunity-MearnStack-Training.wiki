@@ -21,7 +21,7 @@ don't forget to add in the initialState below the current a filtered:null
     };
 ```
 
-and a the end of ContactContext.Provider add the new state filtered and filterContacts and clearFilter
+and at the end of ContactContext.Provider add the new state filtered and filterContacts and clearFilter
 
 ```javascript
  <ContactContext.Provider value={{
