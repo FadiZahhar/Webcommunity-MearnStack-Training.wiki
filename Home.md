@@ -63,7 +63,7 @@ These prerequisites are essential to follow along with the course and participat
 7. [Set And Clear Current Contact](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Set-And-Clear-Current-Contact)
 8. [Edit And Update Contact Action](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Edit-And-Update-Contact-Action)
 9. [Contact Filter Form And State](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Contact-Filter-Form-And-State)
-10. Basic Add And Delete Animation
+10. [Basic Add And Delete Animation](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Basic-Add-And-Delete-Animation)
 
 ### React/Express Authentication
 11. Auth Context & Initial State
