@@ -88,6 +88,38 @@ in the reducer Update the UPDATE_CONTACT to be like that
             }
 ```
 
+this is a full case of action.typ in the reducer updated so far
+
+```javascript
+        case ADD_CONTACT:
+            return {
+                ...state,
+                contacts: [...state.contacts,action.payload]
+            }
+        case UPDATE_CONTACT:
+            return {
+                ...state,
+                contacts: state.contacts.map(contact => contact.id === action.payload.id ? action.payload : contact )
+            }
+        case DELETE_CONTACT:
+            return {
+                ...state,
+                contacts: state.contacts.filter(contact => contact.id !== action.payload)
+            }
+        case SET_CURRENT:
+            return {
+                ...state,
+                current: action.payload
+            }
+        case CLEAR_CURRENT:
+             return {
+                ...state,
+                current: null
+            }
+        default:
+            return state;
+```
+
 ## edit button consume the setCurrent
 in the ContactItem.js component located at src/components/contacts/ContactItem.js update the edit button with the following method
 
