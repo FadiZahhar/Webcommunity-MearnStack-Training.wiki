@@ -152,4 +152,4 @@ const App = () => {
 export default App;
 
 ```
-you can find core reference [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/commit/bd90c33a599f6e8edaaf5d686895e0409838a742)
+you can find code reference [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/commit/bd90c33a599f6e8edaaf5d686895e0409838a742)
