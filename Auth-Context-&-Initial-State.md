@@ -112,5 +112,43 @@ export const LOGIN_FAIL = 'LOGIN_FAIL';
 export const LOGOUT = 'LOGOUT';
 export const CLEAR_ERRORS = 'CLEAR_ERRORS';
 ```
+## consume the AuthState in the app.js
+you can consume the context api authState in wrapping the app.js as followin
 
+```javascript
+import React, {Fragment } from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import Navbar from './components/layout/NavBar';
+import Home from './components/pages/Home';
+import About from './components/pages/About';
+
+import ContactState from './context/contact/ContactState';
+// import the AuthState context api
+import AuthState from './context/auth/AuthState';
+import './App.css';
+
+// wrap the AuthState as the top of the application so all the sub components will inherit the functionality of the context
+const App = () => {
+  return (
+    <AuthState>
+    <ContactState>
+    <BrowserRouter>
+      <Fragment>
+       <Navbar />
+       <div className="container">
+       <Routes>
+          <Route exact path='/' Component={Home} />
+          <Route path='/about' Component={About} />
+        </Routes>
+       </div>
+      </Fragment>
+    </BrowserRouter>
+    </ContactState>
+    </AuthState>
+  );
+};
+
+export default App;
+
+```
 you can find core reference [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/commit/bd90c33a599f6e8edaaf5d686895e0409838a742)
