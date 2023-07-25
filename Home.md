@@ -66,7 +66,7 @@ These prerequisites are essential to follow along with the course and participat
 10. [Basic Add And Delete Animation](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Basic-Add-And-Delete-Animation)
 
 ### React/Express Authentication
-11. Auth Context & Initial State
+11. [Auth Context & Initial State](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Auth-Context-&-Initial-State)
 12. Register & Login Forms
 13. Alert Context, State & Component
 14. User Registration
