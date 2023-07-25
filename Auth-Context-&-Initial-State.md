@@ -127,7 +127,8 @@ import ContactState from './context/contact/ContactState';
 import AuthState from './context/auth/AuthState';
 import './App.css';
 
-// wrap the AuthState as the top of the application so all the sub components will inherit the functionality of the context
+// wrap the AuthState as the top of the application
+// all the sub components will inherit the functionality of the context
 const App = () => {
   return (
     <AuthState>
