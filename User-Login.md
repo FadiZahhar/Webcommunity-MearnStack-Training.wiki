@@ -110,3 +110,5 @@ This is a Login component in a React application that uses context for state man
 10. The `return` statement renders the form on the page. It includes fields for the user to enter their email and password and a submit button to submit the form.
 
 This component provides a form for users to log in. It also handles validation (checking that fields are not empty), submission of the form, and error handling. After successful login, the user is redirected to the home page of the application.
+
+you ma find the updated code [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/commit/ae7c677eb99bb3ef443f52d3eefe57132bd26196)
