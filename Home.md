@@ -73,7 +73,7 @@ These prerequisites are essential to follow along with the course and participat
 15. [Load User And Set Token](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Load-User-And-Set-Token)
 16. [User Login](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/User-Login)
 17. [Logout & Navbar](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Logout-&-Navbar)
-18. PrivateRoute Component()
+18. PrivateRoute Component(https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/PrivateRoute-Component)
 
 ### Contacts API Integration And Deploy
 19. Add Contact
