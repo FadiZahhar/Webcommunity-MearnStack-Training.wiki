@@ -1,6 +1,6 @@
 ## Update the Login Component as following
 
-```javasacript
+```javascript
 import React, { useContext, useEffect, useState } from 'react';
 import AlertContext from '../../context/alert/alertContext';
 import AuthContext from '../../context/auth/authContext';
