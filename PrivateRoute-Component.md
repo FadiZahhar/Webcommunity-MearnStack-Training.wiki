@@ -92,3 +92,134 @@ Let's break down what each part does:
 
 This component is used to ensure that only authenticated users can access certain parts of your application. If the user is not authenticated, they are redirected to the login page. If the authentication status is being loaded, a loading spinner is shown.
 
+## Creating a spinner components
+
+you need to have a spinner.gif put it inside /components/layout folder and also create the Spinner.js file
+
+create the spinner component as following
+
+```javascript
+import React from 'react';
+import spinner from './spinner.gif';
+
+const Spinner = () => (
+  <img
+    src={spinner}
+    style={{ width: '200px', margin: 'auto', display: 'block' }}
+    alt='Loading...'
+  />
+);
+
+export default Spinner;
+
+```
+
+### explaining
+
+The purpose of a Spinner component in a React application is to provide a visual indicator to the user when some kind of processing or request is happening in the background. For example, you might show a spinner while data is being fetched from an API, indicating to the user that the application is still working and the data will be displayed soon. This is an important part of user interface design and improves user experience by providing feedback about what's happening in the application.
+
+Let's examine the provided code:
+
+```javascript
+import React from 'react';
+import spinner from './spinner.gif';
+
+const Spinner = () => (
+  <img
+    src={spinner}
+    style={{ width: '200px', margin: 'auto', display: 'block' }}
+    alt='Loading...'
+  />
+);
+
+export default Spinner;
+```
+
+This code defines a Spinner component that renders an image of a spinner (presumably an animated GIF).
+
+Here is what each line does:
+
+1. `import React from 'react';` This line imports the React library, which is necessary for defining and working with React components.
+
+2. `import spinner from './spinner.gif';` This line imports an animated GIF file that provides the visual of the spinner.
+
+3. `const Spinner = () => (` This line defines a new functional component called Spinner.
+
+4. The next lines are a JSX fragment that gets returned by the Spinner component:
+
+   - `<img` The beginning of an image tag.
+   - `src={spinner}` The `src` attribute of the image is set to the imported spinner GIF, which will be the source file for the image.
+   - `style={{ width: '200px', margin: 'auto', display: 'block' }}` Here we are inline styling the image. The spinner will have a width of 200 pixels, the margin is set to 'auto' (centers the spinner horizontally), and display is set to 'block' (places the spinner on its own line).
+   - `alt='Loading...'` The `alt` attribute is used to provide alternative text for the image if it cannot be displayed. This is also useful for accessibility.
+
+5. `export default Spinner;` This line exports the Spinner component as the default export of this module, allowing it to be imported and used in other parts of your application.
+
+## consuming the private Route
+
+to be able to consume the private route you need to do the following in the app.js
+
+import the private route
+```javascript
+import PrivateRoute from './components/routing/PrivateRoute';
+```
+
+consume the private route with the component need to be rendered as private
+
+```javascript
+ <PrivateRoute exact path='/' Component={Home} />
+```
+
+final code of the App.js so far
+
+```javascript
+import React, {Fragment } from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import Navbar from './components/layout/NavBar';
+import Home from './components/pages/Home';
+import About from './components/pages/About';
+import Register from './components/auth/Register';
+import Login from './components/auth/Login';
+import Alerts from './components/layout/Alerts';
+import PrivateRoute from './components/routing/PrivateRoute';
+
+import ContactState from './context/contact/ContactState';
+import AuthState from './context/auth/AuthState';
+import AlertState from './context/alert/AlertState';
+import setAuthToken from './utils/setAuthToken';
+
+import './App.css';
+
+if(localStorage.token) {
+  setAuthToken(localStorage);
+}
+
+const App = () => {
+  return (
+    <AuthState>
+    <ContactState>
+      <AlertState>
+    <BrowserRouter>
+      <Fragment>
+       <Navbar />
+       <div className="container">
+        <Alerts />
+       <Routes>
+          <PrivateRoute exact path='/' Component={Home} />
+          <Route exact path='/about' Component={About} />
+          <Route exact path='/register' Component={Register} />
+          <Route exact path='/login' Component={Login} />
+        </Routes>
+       </div>
+      </Fragment>
+    </BrowserRouter>
+    </AlertState>
+    </ContactState>
+    </AuthState>
+  );
+};
+
+export default App;
+
+```
+
+you may compare between last section and the current section code changes [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/commit/10dc1271547becd09de6088d489dc10f85ca89c1)
