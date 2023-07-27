@@ -139,4 +139,38 @@ as always don't forget to add the provider of the new methods in the state
     </AuthContext.Provider>
 ```
 
+## Consume the register method in Register.js
+
+in the Register.js component import the following
+
+```javascript
+import React, { useContext, useEffect, useState } from 'react';
+import AuthContext from '../../context/auth/authContext';
+```
+
+in the register component consume the context 
+```javascript
+ const authContext = useContext(AuthContext);
+```
+
+extract the methods from the context and consume them in a useeffect on error change
+```javascript
+ const { register, error, clearErrors } = authContext;
+
+  useEffect(() => {
+    if(error === 'User already exists') {
+      setAlert(error, 'danger');
+      clearErrors();
+    }
+  },[error])
+```
+
+replace the console.log('register submit') with the proper method of the context api
+```javascript
+    register({
+      name,
+      email,
+      password
+    })
+```
 you may find the updated files changes [here](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/commit/7c5369e46fa843a8998bae194425e1ab83a75bef)
