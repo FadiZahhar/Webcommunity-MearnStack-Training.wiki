@@ -76,7 +76,7 @@ These prerequisites are essential to follow along with the course and participat
 18. [PrivateRoute Component](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/PrivateRoute-Component)
 
 ### Contacts API Integration And Deploy
-19. Add Contact
+19. [Add Contact](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Add-Contact/_edit)
 20. Get Clear Contacts
 21. Delete Contacts
 22. Update Contacts
