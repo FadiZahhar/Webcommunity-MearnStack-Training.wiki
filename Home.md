@@ -77,7 +77,7 @@ These prerequisites are essential to follow along with the course and participat
 
 ### Contacts API Integration And Deploy
 19. [Add Contact](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Add-Contact/_edit)
-20. [Get Clear Contacts](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Get-Clear-Contact)
+20. [Get Clear Contacts](https://github.com/FadiZahhar/Webcommunity-MearnStack-Training/wiki/Get-Clear-Contacts)
 21. Delete Contacts
 22. Update Contacts
 23. Prepare and Deploy to Vercel
